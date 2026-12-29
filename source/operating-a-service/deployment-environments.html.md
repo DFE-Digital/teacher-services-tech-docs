@@ -3,7 +3,7 @@
 ## Definitions
 
 - An **environment** is an Azure subscription that has been provisioned for a particular use.
-- A **deployment** is a particular instance of a service and includes all its infrastructure components (DNS, Containers, Pods, Databases, Blob Storage, everything).
+- A **deployment** is a particular instance of a service and includes all its infrastructure components (DNS, Containers, Pods, Databases, Blob Storage, everything). In infrastructure terms this is often known as a *workload*.
 
 ## Terminology
 
