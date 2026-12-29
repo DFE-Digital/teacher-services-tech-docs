@@ -15,9 +15,9 @@ Generally when Enterprise Infrastructure refer to _Pre-Prod_ they mean the __Dev
 
 __Development__ environments are not commonly used.
 
-Predominately service teams use the term "Dev" to refer to local or virtualised development. These kind of environments should be referred to as _Local_.
+Predominately service teams use the term "Dev" to refer to local or virtualised development. These kinds of environments should be referred to as _Local_.
 
-If the deployment uses a mix of locally run systems and ones hosted on a _DEV_ environment then it should be collectively referred to as a __Development__ environment.
+If the deployment uses a mix of locally run systems and ones hosted on a _DEV_ environment then it should be referred to as a __Development__ environment as the Local elements are dependent on the access to the DEV cloud subscription.
 
 ### Deployment naming
 
